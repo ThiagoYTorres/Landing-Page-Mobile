@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+.head{
+    background-color:rgba(82, 0, 255, 1);
+    padding: 30px;
+    text-align: center;
+}
+h1{
+    color: aliceblue;
+    text-transform: uppercase;
+    font-family: 'Bebas neue';
+    line-height: 1.2;
+    letter-spacing: 2px;
+}
+h2{
+    margin-top: 2.4em;
+    color: aliceblue;
+    font-weight: 300;
+    font-size: 0.9rem;
+}
+form{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 0.9rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+input{
+    border: 1px rgba(199, 199, 199, 1);
+    background-color: rgba(237, 237, 237, 1);
+    height: 35px;
+}
+
+.sign{
+    background-color: rgba(82, 0, 255, 1);
+    color: aliceblue;
+    padding: 10px 30px;
+    margin-top: 40px;
+    border: none;
+}
+
+@media ( max-width: 770px ) {  
+    form{
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    input{
+        width: 200px;
+        align-items: center;
+    }
+    .inputs{
+        display: flex;
+        flex-direction: column;
+    }
+  }
